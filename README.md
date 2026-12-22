@@ -1,6 +1,6 @@
 # FedCue
 
-A music player prototype forked from Limusic, refactored with a minimalist, Spotify-inspired interface. The project is in the early experimental stage, with machine learning-powered music recommendations currently in progress.
+A music player prototype forked from [Limusic](https://github.com/SimoHypers/limusic), refactored with a minimalist, Spotify-inspired interface. The project is in the early experimental stage, with machine learning-powered music recommendations currently in progress.
 
 > **Status:** Early prototype — UI/theme refactoring in progress; recommendation model fine-tuning and ecosystem integration are planned for later phases.
 
